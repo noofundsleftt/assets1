@@ -1,7 +1,7 @@
 {
-  "version": "7.2",
-  "notes": "Тест оновлення",
+  "version": "7.4",
+  "notes": "test-release",
   "exe_url": "https://raw.githubusercontent.com/noofundsleftt/assets1/main/m2rshh.exe",
-  "exe_sha256": "6452327106f07a568ab322ffc4f44add2bcad67d52414f9747dcc2232c21208e",
-  "sig": "BUfiqOPsZdQZaP8q3Dj7Z7jvwizrU6t5JHSUyhcbGHPRnxFdMLbEMIv475PxPxWu0S0iyXxuRBn5z+dWVxJTB6VFmXhtFvAoQz+Nxity9FVbgxb/IYrwQ7HYQufrWMpknMmvxDwBm3xymjLRJx1iG2muzMai2phrM0sybgCiNCO6aok8VbzMLKK6d+f2UlbJr/xOE2HRgWENAerHeFqtbbqriUk3hMkWiRomzKxG6ORVEjSLVZW9nfmiAHBbbWhX4U07UYacJrJZzpYYYGDsKBr5tgiiN7FeKghuF5sBKYYMGodJT25HQtGH7+u256Q6WnEkqz2Q2M98DUNoP+pTWQ=="
+  "exe_sha256": "b3873a711ba7accb7ef57483c3f7f0b133404043d2842d740d69641754cd25a8",
+  "sig": "jmIllbOmdAmyLHCmWufai76Zj1UtwePeyaxekH4J2xedGQDB3E2NuTi366ZfxMXnDRs5wFugwzJXrYqozS0i1HXknqeEpi/f4hHpBAvBUdrfwnluNFyF3mX3OBEPh1+nqUXN+wtBm2geCM3UQIFJjvD1vUe6JxP9Ze4V6NFKIWwd2ryAJK0CcddX9jXei9t/bk+6xQqye5rskDymCTd+g/SZhXBP99yDCSSkYyg3tksFIStLF68ZZlVB3ZvOifdlM6wLYL8uYEpMFULit2Pd0ya0e4GqzWYo4dMMP8Oj1RoOdJKqOxNFPlVwnmLfhSQKt0ZrAqWYTQlJcdcP2PjXUA=="
 }
